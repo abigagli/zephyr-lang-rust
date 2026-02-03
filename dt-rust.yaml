@@ -51,6 +51,8 @@
         - "raspberrypi,pico-flash-controller"
         - "zephyr,sim-flash"
         - "st,stm32-flash-controller"
+        - "nordic,rram-controller"
+        - "nordic,nrf91-flash-controller"
       level: 0
   actions:
     - !Instance
